@@ -1,0 +1,41 @@
+body {
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../images/background image.webp");
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+  min-height: 100vh;
+}
+
+.double {
+    border-style: double;
+}
+
+.groove {
+    border-style: groove;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.white {
+    color: white;
+    opacity: 0.9;
+}
+
+.title {
+    text-align: center;
+}
+
+table.content {
+    margin-left: 200px;
+}
+
+table.content tr td {
+    vertical-align: top;
+    width: 600px;
+}
+
+
